@@ -1,2 +1,5 @@
-# ajaz
-Digital visiting card — Ajaz [cb:a2562f11-cbf1-4537-ade1-3b26ecad02bd]
+# Ajaz — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/ajaz/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
